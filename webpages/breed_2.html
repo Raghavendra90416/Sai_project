@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Breed Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Apparoa Farms</h1>
+    <p>Call Us: +91 63015 18090</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+
+  <div class="container">
+    <h2>Breed Name (e.g., Breed 1)</h2>
+    <img src="breed1-detail.jpg" alt="Breed Image" class="breed-img">
+
+    <p>Full description of the breed goes here.</p>
+
+    <h3>Price: ₹250 per kg</h3>
+
+    <label for="quantity">Quantity (kg):</label>
+    <input type="number" id="quantity" name="quantity" min="1" max="99" value="1">
+
+    <button onclick="addToCart()">Add to Cart</button>
+
+    <br><br>
+    <a href="cart.html" class="btn">Go to Cart</a>
+  </div>
+
+  <script>
+    function addToCart() {
+      alert("Item added to cart!");
+      // You can replace this with localStorage or actual JS logic
+    }
+  </script>
+
+</body>
+</html>

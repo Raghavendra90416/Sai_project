@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Breed Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Apparoa Farms</h1>
+    <p>Call Us: +91 63015 18090</p>
+  </header>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/cart">Cart</a>
+  </nav>
+  <div class="container">
+    <h2>{{ breed.name }}</h2>
+    <img src="{{ breed.image_url }}" alt="Breed Image" class="breed-img">
+    <p>{{ breed.description }}</p>
+    <!-- Add price and other details as needed -->
+  </div>
+  <script>
+    // This is a placeholder for any JavaScript code you might need
+  </script>
+</body>
+</html>
